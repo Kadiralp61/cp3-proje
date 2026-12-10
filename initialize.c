@@ -1,6 +1,7 @@
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
+#include <time.h>
 #include "pokemon.h"
 
 /*
@@ -291,6 +292,9 @@ void initialize(Type types[TYPE_COUNT], Move **moves, int *moveCount,
 {
     int i;
     int k;
+
+    /* 0) Rastgeleliği her çalıştırmada farklı yap */
+    srand((unsigned int)time(NULL));
 
     /* 1) Üç başlatma fonksiyonunu sırayla çağır */
     initializeTypes(types);
